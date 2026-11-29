@@ -130,3 +130,4 @@
 | 83 | [C4 as Code - Structurizr DSL for Living Diagrams](november/83-c4-as-code-structurizr-dsl-living-diagrams.md) | C4 Model - Structurizr DSL - Architecture as Code - Living Documentation - CI Pipelines | Wed, 18 Nov 2026 |
 | 84 | [Architecture Fitness Functions - Enforcing Design with ArchUnit](november/84-architecture-fitness-functions-archunit.md) | Fitness Functions - ArchUnit - Layered Architecture - Dependency Rules - CI Enforcement | Sun, 22 Nov 2026 |
 | 85 | [Domain-Aware Prompts - Injecting Business Context into LLMs](november/85-domain-aware-prompts-business-context-llms.md) | Domain-Aware Prompts - Ubiquitous Language - Bounded Context - Prompt Templates - Spring AI | Wed, 25 Nov 2026 |
+| 86 | [Evaluating Domain Agents - Golden Datasets and Regression Tests](november/86-evaluating-domain-agents-golden-datasets.md) | Agent Evaluation - Golden Datasets - Regression Testing - JUnit 5 - Quality Gates | Sun, 29 Nov 2026 |
