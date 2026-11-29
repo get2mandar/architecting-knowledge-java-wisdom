@@ -1,7 +1,6 @@
 ## 📚 All Posts (2026)
 
 ### February 2026
-
 | #  | Title | Topic | Published |
 |----|-------|-------|-----------|
 | 01 | [The Optional Mindset](february/01-optional-mindset.md) | Optional API | Wed, 04 Feb 2026 |
@@ -14,7 +13,6 @@
 
 
 ### March 2026
-
 | #  | Title | Topic | Published |
 |----|-------|-------|-----------|
 | 08 | [Spring Bean Scopes - The Lifecycle You Ignore](march/08-bean-scopes.md) | Bean Lifecycle | Sun, 01 Mar 2026 |
@@ -55,6 +53,7 @@
 | 33 | [Generics - Type Safety Without the Headache](may/33-generics.md) | Java Generics - Type Safety - Wildcards - PECS Principle | Wed, 27 May 2026 |
 | 34 | [Spring Boot Actuator - Production-Ready Endpoints](may/34-spring-boot-actuator.md) | Spring Boot Actuator - Monitoring - Health Checks - Metrics | Sun, 31 May 2026 |
 
+
 ### June 2026
 | # | Title | Topic | Published |
 |---|-------|-------|-----------|
@@ -66,6 +65,7 @@
 | 40 | [Cache Abstraction - @Cacheable Done Right](june/40-cache-abstraction.md) | Spring Cache Abstraction - @Cacheable - @CacheEvict - Cache Managers | Sun, 21 Jun 2026 |
 | 41 | [Java Streams - Gatherers (Custom Stream Operations)](june/41-java-stream-gatherers.md) | Java Streams - Gatherers - Custom Intermediate Operations - Java 22+ | Wed, 24 Jun 2026 |
 | 42 | [Message Queues - Event Streaming with Kafka](june/42-message-queues-kafka.md) | Apache Kafka - Event Streaming - Message Queues - Distributed Systems | Sun, 28 Jun 2026 |
+
 
 ### July 2026
 | # | Title | Topic | Published |
@@ -80,6 +80,7 @@
 | 50 | [Embedding Models - Semantic Search with pgvector](july/50-embedding-models-semantic-search.md) | Embedding Models - Text-Embedding-3 - Semantic Search - pgvector Integration | Sun, 26 Jul 2026 |
 | 51 | [AI Observability - Tracing LLM Calls with OpenTelemetry](july/51-ai-observability-opentelemetry.md) | Spring Boot - OpenTelemetry - LLM Observability - Distributed Tracing | Wed, 29 Jul 2026 |
 
+
 ### August 2026
 | # | Title | Topic | Published |
 |---|-------|-------|-----------|
@@ -93,6 +94,7 @@
 | 59 | [Handling Imbalanced Data - Sampling, Weighting, and Rebalancing](august/59-handling-imbalanced-data.md) | Imbalanced Data - SMOTE - Cost-Sensitive Learning - Ensemble Methods | Wed, 26 Aug 2026 |
 | 60 | [Data Privacy and Governance in ML Systems - Compliance and Ethics](august/60-data-privacy-governance.md) | Data Privacy - GDPR - Audit Trails - Model Lineage - Compliance | Sun, 30 Aug 2026 |
 
+
 ### September 2026
 | # | Title | Topic | Published |
 |---|-------|-------|-----------|
@@ -105,6 +107,7 @@
 | 67 | [Distributed Consensus in Model Training - Handling Partial Failures](september/67-distributed-consensus-model-training.md) | Distributed Training - Parameter Servers - Consensus - Stragglers - Byzantine Resilience | Wed, 23 Sep 2026 |
 | 68 | [Failure Recovery Without Retries - Bulkheads and Fallbacks](september/68-failure-recovery-bulkheads-fallbacks.md) | Bulkheads - Fallbacks - Resource Isolation - Load Shedding | Sun, 27 Sep 2026 |
 | 69 | [Model Versioning in Production - Blue-Green and Canary Deployments](september/69-model-versioning-blue-green-canary.md) | Model Versioning - Blue-Green Deployment - Canary Releases - Rollback Strategy | Wed, 30 Sep 2026 |
+
 
 ### October 2026
 | # | Title | Topic | Published |
@@ -131,3 +134,9 @@
 | 84 | [Architecture Fitness Functions - Enforcing Design with ArchUnit](november/84-architecture-fitness-functions-archunit.md) | Fitness Functions - ArchUnit - Layered Architecture - Dependency Rules - CI Enforcement | Sun, 22 Nov 2026 |
 | 85 | [Domain-Aware Prompts - Injecting Business Context into LLMs](november/85-domain-aware-prompts-business-context-llms.md) | Domain-Aware Prompts - Ubiquitous Language - Bounded Context - Prompt Templates - Spring AI | Wed, 25 Nov 2026 |
 | 86 | [Evaluating Domain Agents - Golden Datasets and Regression Tests](november/86-evaluating-domain-agents-golden-datasets.md) | Agent Evaluation - Golden Datasets - Regression Testing - JUnit 5 - Quality Gates | Sun, 29 Nov 2026 |
+
+
+### December 2026
+| # | Title | Topic | Published |
+|---|-------|-------|-----------|
+| 87 | [Same Feature, Fewer Lines - Java 8 vs Java 25 Side by Side](november/87-same-feature-fewer-lines-java-8-vs-java-25.md) | Modern Java - Records - Switch Expressions - Text Blocks - Pattern Matching - Streams | Wed, 02 Dec 2026 |
