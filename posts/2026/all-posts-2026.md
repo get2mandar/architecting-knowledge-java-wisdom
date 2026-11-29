@@ -139,4 +139,4 @@
 ### December 2026
 | # | Title | Topic | Published |
 |---|-------|-------|-----------|
-| 87 | [Same Feature, Fewer Lines - Java 8 vs Java 25 Side by Side](november/87-same-feature-fewer-lines-java-8-vs-java-25.md) | Modern Java - Records - Switch Expressions - Text Blocks - Pattern Matching - Streams | Wed, 02 Dec 2026 |
+| 87 | [Same Feature, Fewer Lines - Java 8 vs Java 25 Side by Side](december/87-same-feature-fewer-lines-java-8-vs-java-25.md) | Modern Java - Records - Switch Expressions - Text Blocks - Pattern Matching - Streams | Wed, 02 Dec 2026 |
