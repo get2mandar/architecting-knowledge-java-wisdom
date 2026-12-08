@@ -140,3 +140,5 @@
 | # | Title | Topic | Published |
 |---|-------|-------|-----------|
 | 87 | [Same Feature, Fewer Lines - Java 8 vs Java 25 Side by Side](12-december/87-same-feature-fewer-lines-java-8-vs-java-25.md) | Modern Java - Records - Switch Expressions - Text Blocks - Pattern Matching - Streams | Wed, 02 Dec 2026 |
+| 88 | [Records as Data Carriers in Spring Services](12-december/88-records-data-carriers-spring-services.md) | Java Records - Spring Boot - DTOs - ConfigurationProperties - Query Projections - Domain Events | Sun, 06 Dec 2026 |
+| 89 | [Exhaustive Switch on Domain Events - Compiler-Enforced Business Rules](12-december/89-exhaustive-switch-domain-events-compiler-enforced-rules.md) | Sealed Interfaces - Exhaustive Switch - Domain Events - Pattern Matching - Compile-Time Safety | Wed, 09 Dec 2026 |
