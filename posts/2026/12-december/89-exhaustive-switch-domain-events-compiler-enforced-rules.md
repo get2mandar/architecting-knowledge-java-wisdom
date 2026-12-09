@@ -1,7 +1,7 @@
 # Post #89: Exhaustive Switch on Domain Events - Compiler-Enforced Business Rules
 
-**Series:** Architecting Knowledge - Java Wisdom Series
-**Published:** December 9, 2026
+**Series:** Architecting Knowledge - Java Wisdom Series  
+**Published:** December 9, 2026  
 **Topic:** Sealed Interfaces, Exhaustive Switch, Domain Events, Pattern Matching, Compile-Time Safety
 
 ---
