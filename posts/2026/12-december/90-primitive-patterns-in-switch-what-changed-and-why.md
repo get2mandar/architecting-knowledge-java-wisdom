@@ -1,7 +1,7 @@
 # Post #90: Primitive Patterns in Switch - What Changed and Why
 
-**Series:** Architecting Knowledge - Java Wisdom Series
-**Published:** December 13, 2026
+**Series:** Architecting Knowledge - Java Wisdom Series  
+**Published:** December 13, 2026  
 **Topic:** Primitive Type Patterns, instanceof, switch, Safe Conversions, Preview Features
 
 ---
