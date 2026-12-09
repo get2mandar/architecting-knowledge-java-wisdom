@@ -1,7 +1,7 @@
 # Post #88: Records as Data Carriers in Spring Services
 
-**Series:** Architecting Knowledge - Java Wisdom Series
-**Published:** December 6, 2026
+**Series:** Architecting Knowledge - Java Wisdom Series  
+**Published:** December 6, 2026  
 **Topic:** Java Records, Spring Boot, DTOs, ConfigurationProperties, Query Projections, Domain Events
 
 ---
