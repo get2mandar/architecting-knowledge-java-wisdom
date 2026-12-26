@@ -26,8 +26,8 @@ This GitHub repository contains sample source code presented as README Markdown 
 
 ## 📚 Posts
 
-[All Posts (2026)](posts/2026/all-posts-2026.md) | Post #1 to Post #95
-[All Posts (2027)](posts/2027/all-posts-2027.md) | Post #96 Onwards...
+[All Posts (2026)](posts/2026/all-posts-2026.md) | Post #1 to Post #95   
+[All Posts (2027)](posts/2027/all-posts-2027.md) | Post #96 Onwards...   
 
 
 ---
