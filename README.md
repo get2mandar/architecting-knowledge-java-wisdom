@@ -9,20 +9,25 @@ This GitHub repository contains sample source code presented as README Markdown 
 ## 🎯 Series Goals
 
 - **Practical over Theoretical**: Every post shows real code you can use quickly.
-- **Architect's Perspective**: Focus on design decisions, not just syntax.
+- **Architect's Perspective**: Focus on design decisions and trade-offs, not just syntax.
 - **Bite-sized Learnings**: 5-minute reads with immediate value.
+- **Modern and Current:** Examples target recent Java LTS releases and current Spring practices.
+
 
 ## 📖 Topics Covered
 
-- Core Java (Optional, Streams, Records, Pattern Matching)
-- Spring Framework (Transactions, Bean Lifecycle, JPA)
-- Concurrency & Performance
-- Modern Java Features (Sealed Classes, Virtual Threads)
-- Architecture & Design Patterns
+- **Core Java**: Optional, Streams, Records, Pattern Matching, Text Blocks
+- **Spring Framework**: Transactions, Bean Lifecycle, JPA, Spring Boot Configuration
+- **Concurrency & Performance:** Threads and Executors, Virtual Threads, Memory and Runtime Behaviour
+- **Modern Java Features:** Sealed Classes, Virtual Threads, Language Changes in Recent LTS Releases
+- **Architecture & Design Patterns:** Design Decisions, Trade-offs, Clean Code and Layering
+- **Java & AI:** Spring AI, LangChain4j and the JDK Features that Support AI Workloads
+
 
 ## 📚 Posts
 
-[All Posts (2026)](posts/2026/all-posts-2026.md) | Post #1 Onwards...
+[All Posts (2026)](posts/2026/all-posts-2026.md) | Post #1 to Post #95
+[All Posts (2027)](posts/2027/all-posts-2027.md) | Post #96 Onwards...
 
 
 ---
